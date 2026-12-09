@@ -13,7 +13,7 @@ void main()
 
 	printf("The value %d is stored at address %u:", var, &var);
 
-	/* Prints value stored in ptr variable (ptr_var) and address 
+	/* Prints value stored in ptr variable (ptr_var) and address
 	  where ptr_var is stored */
 
 	printf("\nThe value %u is stored at address: %u", 
@@ -23,4 +23,5 @@ void main()
 		var is stored, using pointer to variable */
 
 	printf("\nThe value %d is stored at address:%u", *ptr_var, 			ptr_var);
+	getchar()
 }
